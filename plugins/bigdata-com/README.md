@@ -1,6 +1,6 @@
 # Bigdata.com plugin
 
-Financial research for Claude, ChatGPT and Microsoft 365 Copilot, built by [RavenPack](https://www.ravenpack.com/). The plugin connects the host to the [Bigdata.com](https://bigdata.com/) MCP server and adds 24 skills that turn its tools into finished analyst work, grounded in licensed news, filings, transcripts, broker research and estimates, plus files you upload. Every report cites its sources and gives no buy, hold or sell call.
+Financial research for Claude, ChatGPT, Microsoft 365 Copilot and Google Antigravity, built by [RavenPack](https://www.ravenpack.com/). The plugin connects the host to the [Bigdata.com](https://bigdata.com/) MCP server and adds 24 skills that turn its tools into finished analyst work, grounded in licensed news, filings, transcripts, broker research and estimates, plus files you upload. Every report cites its sources and gives no buy, hold or sell call.
 
 ## Requirements
 
@@ -15,6 +15,8 @@ In Claude Code, run `/plugin marketplace add Bigdata-com/bigdata-plugins-marketp
 ```bash
 claude mcp add --transport http bigdata_com https://mcp.bigdata.com/ --header "x-api-key: YOUR_API_KEY"
 ```
+
+In Google Antigravity, clone the repository, run `agy plugin install` on the `plugins/bigdata-com` folder and enter your API key from [platform.bigdata.com/api-keys](https://platform.bigdata.com/api-keys) when asked. The plugin's `mcp_config.json` connects to `https://mcp.bigdata.com/` with that key.
 
 Then ask something like "Prepare an earnings preview for Broadcom".
 
@@ -38,6 +40,8 @@ Queries go to the Bigdata.com MCP server at `https://mcp.bigdata.com` and are an
 Each skill is a folder with a `SKILL.md`, the reference files it loads, and an `agents/openai.yaml` for ChatGPT and Codex.
 
 `library/` holds what the skills share: `output-standard.md` (the rules every report follows), `working-with-bigdata.md` (which data answers which question), the method files under `methods/` and the sector primers under `sectors/`. A skill lists the files it needs in its frontmatter (`bigdata-refs`, `bigdata-sector-primer`), and `packaging/bigdata-com/scripts/sync_library.py` copies them into its `references/` folder, because claude.ai and Microsoft Cowork only load files inside the skill folder. Edit the library, run the sync, and commit both.
+
+The Antigravity manifest is `.antigravity-plugin/plugin.json` and its connector is `mcp_config.json`. Antigravity promotes the manifest to the plugin root and leaves out `.mcp.json` when it builds its bundle, so `agy plugin validate plugins/bigdata-com` reports a warning for `.mcp.json` that you can ignore. Keep the `version` in `.antigravity-plugin/plugin.json` equal to the one in `.claude-plugin/plugin.json`, and bump both on each release.
 
 `packaging/bigdata-com/scripts/check_skills.py` validates every skill against the Claude, OpenAI and Microsoft limits. The `build-*.sh` scripts in the same folder build the ChatGPT package, the Microsoft 365 Copilot Cowork package (the 19 skills listed in `packaging/bigdata-com/microsoft/manifest.json`), standalone skill archives, and a development zip for trying a branch in claude.ai.
 
