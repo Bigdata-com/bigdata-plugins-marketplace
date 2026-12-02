@@ -1,0 +1,39 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bigdata-com",
+  "displayName": "Bigdata.com",
+  "version": "2.0.0",
+  "description": "Cited financial research on companies, sectors, countries and markets: earnings, valuation, comps, risk, themes and macro, from licensed data.",
+  "logo": "assets/bigdata-icon-black.svg",
+  "suggestedPrompts": [
+    "Give me a market wrap for today with what moved and why.",
+    "Check my watchlist: Nvidia, Micron, ASML and TSMC, what changed this week?",
+    "Preview Micron's next earnings: consensus, what is priced in, and what to watch."
+  ],
+  "author": {
+    "name": "RavenPack",
+    "email": "support@bigdata.com",
+    "url": "https://bigdata.com"
+  },
+  "homepage": "https://docs.bigdata.com/mcp-reference/plugins/bigdata-com",
+  "repository": "https://github.com/Bigdata-com/bigdata-plugins-marketplace",
+  "keywords": [
+    "bigdata",
+    "ravenpack",
+    "finance",
+    "stocks",
+    "companies",
+    "sectors",
+    "markets",
+    "watchlist",
+    "earnings",
+    "valuation",
+    "comps",
+    "thesis",
+    "moat",
+    "risk",
+    "credit",
+    "macro",
+    "screening"
+  ]
+}

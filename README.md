@@ -2,7 +2,7 @@
 
 [Bigdata.com](https://bigdata.com/) is the financial data layer for AI agents, built by [RavenPack](https://www.ravenpack.com/). Its remote MCP server gives any MCP client cited search over licensed news, regulatory filings, earnings call transcripts, broker research and private documents, plus company, country, market, ETF, sentiment and portfolio tearsheets, screens and an events calendar.
 
-This repository is the public home of that server: the install guide for every host, the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.bigdata%2Fbigdata-mcp/versions/latest) entry (`server.json`), and the official **bigdata-com** plugin with 24 financial research skills for Claude, VS Code, Copilot CLI and Cursor team marketplaces.
+This repository is the public home of that server: the install guide for every host, the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.bigdata%2Fbigdata-mcp/versions/latest) entry (`server.json`), and the official **bigdata-com** plugin with 24 financial research skills for Claude, VS Code, Copilot CLI, Cursor and Google Antigravity.
 
 The server itself is a hosted service at `https://mcp.bigdata.com/`. There is nothing to run locally.
 
@@ -45,7 +45,7 @@ Prepare an earnings preview for Broadcom with inline citations.
 | Claude.ai, Claude Desktop | OAuth | Official [connector](https://claude.ai/directory/connectors/bigdata) and [plugin](https://claude.ai/customize/plugins/id/bigdata-com%40knowledge-work-plugins) in the Claude directory: [Web link](https://claude.com/marketplace/connectors/bigdata). Sign in with your Bigdata.com account. |
 | ChatGPT | OAuth | [Official plugin](https://chatgpt.com/plugins/plugin_asdk_app_69491eceef3c8191beb70788b7840429) in the OpenAI plugin directory: [Web page link](https://openai.com/business/plugins/bigdata-com/). Sign in with your Bigdata.com account. |
 | Microsoft Copilot Studio | OAuth | Listed in the Copilot Studio tool catalog as Bigdata.com MCP. |
-| Cursor, VS Code, Copilot CLI, Claude Code, Codex, Snowflake Cortex Code, Qwen Code, Grok, Cline and any other MCP client | API key | Send the key as the `x-api-key` header. |
+| Cursor, VS Code, Copilot CLI, Claude Code, Codex, Google Antigravity, Snowflake Cortex Code, Qwen Code, Grok, Cline and any other MCP client | API key | Send the key as the `x-api-key` header. |
 
 GitHub Docs state that Copilot cloud agent and Copilot code review "do not currently support remote MCP servers that leverage OAuth", so use the API key there.
 
@@ -132,6 +132,17 @@ To sign in with OAuth instead, create a client under [OAuth Clients](https://pla
 
 Replace the placeholder in the `x-api-key` field with your key and click **Install**. Guide: [MCP Integration with API Key](https://docs.bigdata.com/mcp-reference/api-integrations/mcp-api-integration). Cursor Teams and Enterprise admins can import this repository as a team marketplace (Dashboard, Plugins & MCPs, Add Marketplace, Import from Repo); the Cursor manifests are in `.cursor-plugin/`.
 
+### Google Antigravity
+
+Clone this repository and install the plugin, with the MCP connector and the research skills, with the Antigravity CLI:
+
+```bash
+git clone https://github.com/Bigdata-com/bigdata-plugins-marketplace
+agy plugin install ./bigdata-plugins-marketplace/plugins/bigdata-com
+```
+
+Antigravity asks for your API key from [platform.bigdata.com/api-keys](https://platform.bigdata.com/api-keys) the first time, and keeps the plugin off until you enter it. To check the plugin before installing it, run `agy plugin validate plugins/bigdata-com`; the one warning about `.mcp.json` is expected, because that file is for Claude Code.
+
 ### Microsoft Copilot Studio
 
 Bigdata.com is an official tool in Copilot Studio. Open your agent, go to **Tools, Add tool**, search **Bigdata.com**, select **Bigdata.com MCP** and click **Add and configure**. The agent can then be shared in Teams and Microsoft 365 Copilot. Guide: [Microsoft Copilot MCP Integration](https://docs.bigdata.com/mcp-reference/oauth-integrations/microsoft-copilot-mcp-integration).
@@ -197,7 +208,7 @@ Grouped by job. The authoritative list, with parameters and examples, is the [MC
 |--------|-------------|---------------|
 | **bigdata-com** | 24 financial research skills on top of the MCP tools: market wraps, watchlist checks, company briefs, why a stock moved, catalysts, quick takes, deep dives, theses, valuation, comps, scenarios, earnings quality, moat, capital allocation, risk, credit, earnings previews and reviews, deals, special situations, sector, theme, country and macro research, and screens. Includes the MCP connector configuration. | [View docs](https://docs.bigdata.com/mcp-reference/plugins/bigdata-com) |
 
-Manifests: `.claude-plugin/marketplace.json` (Claude Code and Copilot CLI), `.cursor-plugin/marketplace.json` (Cursor), `plugins/bigdata-com/.mcp.json` (the connector).
+Manifests: `.claude-plugin/marketplace.json` (Claude Code and Copilot CLI), `.cursor-plugin/marketplace.json` (Cursor), `plugins/bigdata-com/.mcp.json` (the connector for Claude and Cursor), `plugins/bigdata-com/.antigravity-plugin/plugin.json` and `plugins/bigdata-com/mcp_config.json` (Google Antigravity).
 
 ## Registry entry
 
