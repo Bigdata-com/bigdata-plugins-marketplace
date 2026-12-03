@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "app-69491eceef3c8191beb70788b7840429",
-  "version": "11.0.2",
+  "version": "11.0.3",
   "description": "Bigdata.com brings business intelligence, news search, company monitoring and cited research from public and private sources into ChatGPT.",
   "author": {
     "name": "RavenPack",
@@ -10,7 +10,7 @@
   "homepage": "https://bigdata.com/connectors",
   "keywords": [
     "business intelligence",
-    "business research",
+    "investment research",
     "market intelligence",
     "competitive intelligence",
     "news",
@@ -18,15 +18,15 @@
     "news monitoring",
     "company research",
     "competitor monitoring",
-    "entity search",
+    "equity research",
     "knowledge graph",
     "media sentiment",
     "industry research",
     "company watchlists",
-    "meeting briefs",
+    "investing",
     "private documents",
     "enterprise search",
-    "research reports",
+    "stock research",
     "market data",
     "company fundamentals",
     "earnings transcripts",
@@ -67,7 +67,7 @@
         "logo": "./assets/bigdata-icon-black.svg"
       },
       "publication": {
-        "release_notes": "Reframes the OpenAI listing around business intelligence, news research and monitoring. Updates the description, capabilities, discovery keywords and starter prompts, including a quantitative chipmaker screen followed by cited long/short research. MCP configuration, bundled skills and assets are unchanged."
+        "release_notes": "Reframes the OpenAI listing around business intelligence, news research and monitoring. Updates the description, capabilities, discovery keywords and starter prompts, including a quantitative chipmaker screen followed by cited long/short research. Keeps 25 discovery keywords, including explicit investing, investment research, stock research and equity research terms. MCP configuration, bundled skills and assets are unchanged."
       },
       "onboardingSkill": "./skills/bigdata/SKILL.md"
     }
