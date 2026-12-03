@@ -1,36 +1,36 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "app-69491eceef3c8191beb70788b7840429",
-  "version": "11.0.1",
-  "description": "Bigdata.com brings cited market data, news, filings, transcripts, fundamentals, sentiment and 24 research skills into ChatGPT.",
+  "version": "11.0.3",
+  "description": "Bigdata.com brings business intelligence, news search, company monitoring and cited research from public and private sources into ChatGPT.",
   "author": {
     "name": "RavenPack",
     "url": "https://bigdata.com"
   },
   "homepage": "https://bigdata.com/connectors",
   "keywords": [
-    "finance",
-    "financial",
-    "research",
-    "news",
-    "transcripts",
-    "fundamentals",
-    "filings",
-    "sentiment",
-    "financial research",
-    "stock research",
-    "company research",
+    "business intelligence",
+    "investment research",
     "market intelligence",
-    "premium news",
-    "SEC filings",
-    "earnings call transcripts",
-    "analyst research",
-    "broker research",
-    "market data",
-    "macroeconomic data",
-    "watchlists",
-    "sector analysis",
+    "competitive intelligence",
+    "news",
+    "news search",
+    "news monitoring",
+    "company research",
+    "competitor monitoring",
+    "equity research",
+    "knowledge graph",
+    "media sentiment",
+    "industry research",
+    "company watchlists",
+    "investing",
     "private documents",
+    "enterprise search",
+    "stock research",
+    "market data",
+    "company fundamentals",
+    "earnings transcripts",
+    "regulatory filings",
     "Bigdata.com",
     "Bigdata",
     "RavenPack"
@@ -39,33 +39,35 @@
     "com.openai": {
       "interface": {
         "displayName": "Bigdata.com",
-        "shortDescription": "Finance research, news & data",
-        "longDescription": "Bigdata.com is the AI grounding layer for finance, bringing cited financial research directly into ChatGPT. Research stocks and companies, follow the latest news on your portfolio, and query market data, fundamentals, SEC filings, earnings call transcripts, broker and analyst research, sentiment signals, and premium news using real, citable sources.\n\nSearch billions of documents spanning 25+ years. Depending on account entitlements and source availability, coverage may include 10M+ new public news documents monthly; 200+ premium news sources such as Financial Times, Benzinga, MT Newswires, CNBC, and more; filings across 50+ countries; 30+ years of fundamentals; expert interviews; and podcasts. RavenPack's financial knowledge graph helps resolve company and entity names automatically, so a plain-language question can surface relevant filings, transcripts, news, and data. This reduces manual ticker matching and helps you verify numbers and quotes against their cited sources.\n\nBuilt for anyone making a financial decision, from individual investors researching a stock or tracking a portfolio to analysts at hedge funds, asset managers, and investment banks. Run an initiation report, compare two 10-Ks, prepare a pre-earnings or pre-FOMC briefing, track a competitor, monitor a sentiment shift as it develops, or build a sourced brief before a call, all within one grounded research workflow.\n\nGo beyond public data by bringing your own research into the picture. With appropriate permissions, upload and search private notes, internal analysis, artifacts, and files alongside public filings and market data. This combines proprietary insight with external evidence in a single query.\n\nConnect through ChatGPT without writing code. Once connected, start searching cited financial data with a plain-language prompt.\n\nSource coverage varies by account and entitlement. Bigdata.com provides research, not investment advice; review cited sources before making investment decisions.",
+        "shortDescription": "Business intelligence & news",
+        "longDescription": "Bigdata.com brings business intelligence, news research and monitoring into ChatGPT. Find relevant information, follow companies and industry developments, and turn public sources and your own content into cited briefings, comparisons and research reports.\n\nSearch current and historical news, regulatory filings, earnings transcripts, expert interviews, podcasts and research. Investigate competitors, customers, suppliers, industries, economic developments and emerging topics. Prepare a meeting brief, compare company announcements, research a new market or understand the developments behind a business trend, with links to the underlying sources.\n\nCreate company watchlists and scheduled search monitors to follow product launches, partnerships, leadership changes, regulation and other business events reported in news and documents. Preview what a monitor would find before activating it, then review the developments it identifies. RavenPack's knowledge graph helps identify companies and focus research on the right entities. Analyze company media sentiment and attention to understand how coverage is changing and which stories are driving it.\n\nBring your own knowledge into the same research workflow. Search accessible internal notes, uploaded documents and content from connected sources alongside external information. Save research notes and reports to Bigdata.com so they can be retrieved and reused in later work. Access depends on your connected sources, permissions and account entitlements.\n\nAdd financial and economic context when it matters: market data, company fundamentals, earnings, economic indicators and corporate events. Specialized financial and investment research capabilities support deeper analysis within the same workflow.\n\nBuilt for strategy, competitive intelligence, market research, communications and investment teams. Source coverage and data availability vary by account and entitlement.",
         "developerName": "RavenPack",
         "category": "Productivity",
         "capabilities": [
-          "Market wraps, watchlist checks, company briefs and why a stock moved",
-          "Earnings previews and reviews with what the price implies",
-          "Deep dives, theses, valuation, comps, scenarios and earnings quality",
-          "Moat, capital allocation, risk, credit, deals and special situations",
-          "Sector, theme, country and macro research, and company screens",
-          "Search cited news, filings, transcripts and research; private documents too"
+          "Search current and historical news, filings, transcripts, expert interviews and research",
+          "Prepare cited company briefs, competitor updates, meeting briefs and industry reports",
+          "Create company watchlists and monitor business events reported in news and documents",
+          "Identify companies with RavenPack's knowledge graph and find relevant coverage",
+          "Analyze company media sentiment, attention and the stories driving coverage",
+          "Search accessible private content alongside public sources, subject to permissions",
+          "Save research notes and reports to Bigdata.com for retrieval and reuse",
+          "Add market data, company fundamentals, economic indicators and events to business research"
         ],
         "websiteURL": "https://bigdata.com",
         "supportURL": "https://docs.bigdata.com/support",
         "privacyPolicyURL": "https://bigdata.com/privacy-policy",
         "termsOfServiceURL": "https://bigdata.com/mcp-terms-and-conditions",
         "defaultPrompt": [
-          "Give me a market wrap for today with what moved and why.",
-          "Check my watchlist: Nvidia, Micron, ASML and TSMC, what changed this week?",
-          "Preview Micron's next earnings: consensus, what is priced in, and what to watch."
+          "Prepare a sourced competitor briefing on Microsoft, Google and Amazon, covering their latest business developments.",
+          "Help me set up a news monitor for AI product launches, partnerships and leadership changes.",
+          "Screen the top 100 chipmakers by market cap for long/short theses using growth, margins, valuation and cited news and filings."
         ],
         "brandColorDark": "#FFFFFF",
         "composerIcon": "./assets/bigdata-icon-black.svg",
         "logo": "./assets/bigdata-icon-black.svg"
       },
       "publication": {
-        "release_notes": "Changes the directory category from Finance to Productivity and reduces discovery keywords from 44 to 25. MCP configuration, bundled skills, assets and listing copy are unchanged."
+        "release_notes": "Reframes the OpenAI listing around business intelligence, news research and monitoring. Updates the description, capabilities, discovery keywords and starter prompts, including a quantitative chipmaker screen followed by cited long/short research. Keeps 25 discovery keywords, including explicit investing, investment research, stock research and equity research terms. MCP configuration, bundled skills and assets are unchanged."
       },
       "onboardingSkill": "./skills/bigdata/SKILL.md"
     }
