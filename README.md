@@ -45,7 +45,8 @@ Prepare an earnings preview for Broadcom with inline citations.
 | Claude.ai, Claude Desktop | OAuth | Official [connector](https://claude.ai/directory/connectors/bigdata) and [plugin](https://claude.ai/customize/plugins/id/bigdata-com%40knowledge-work-plugins) in the Claude directory: [Web link](https://claude.com/marketplace/connectors/bigdata). Sign in with your Bigdata.com account. |
 | ChatGPT | OAuth | [Official plugin](https://chatgpt.com/plugins/plugin_asdk_app_69491eceef3c8191beb70788b7840429) in the OpenAI plugin directory: [Web page link](https://openai.com/business/plugins/bigdata-com/). Sign in with your Bigdata.com account. |
 | Microsoft Copilot Studio | OAuth | Listed in the Copilot Studio tool catalog as Bigdata.com MCP. |
-| Cursor, VS Code, Copilot CLI, Claude Code, Codex, Google Antigravity, Snowflake Cortex Code, Qwen Code, Grok, Cline and any other MCP client | API key | Send the key as the `x-api-key` header. |
+| Google Antigravity | OAuth | Official **bigdata-com** plugin in the Antigravity Marketplace. Sign in with your Bigdata.com account. |
+| Cursor, VS Code, Copilot CLI, Claude Code, Codex, Snowflake Cortex Code, Qwen Code, Grok, Cline and any other MCP client | API key | Send the key as the `x-api-key` header. |
 
 GitHub Docs state that Copilot cloud agent and Copilot code review "do not currently support remote MCP servers that leverage OAuth", so use the API key there.
 
@@ -134,14 +135,16 @@ Replace the placeholder in the `x-api-key` field with your key and click **Insta
 
 ### Google Antigravity
 
-Clone this repository and install the plugin, with the MCP connector and the research skills, with the Antigravity CLI:
+Install the **bigdata-com** plugin from the Antigravity Marketplace, then click **Authenticate** on the `bigdata-com` MCP server under **Customizations > Installed** (or run `/mcp` in the Antigravity CLI) and sign in with your Bigdata.com account.
+
+To install from a local clone instead, replace the OAuth placeholders in `plugins/bigdata-com/mcp_config.json` with credentials from an OAuth client configured with `https://antigravity.google/oauth-callback` as an allowed redirect URI (or use an `x-api-key` header from [platform.bigdata.com/api-keys](https://platform.bigdata.com/api-keys)), and run:
 
 ```bash
 git clone https://github.com/Bigdata-com/bigdata-plugins-marketplace
 agy plugin install ./bigdata-plugins-marketplace/plugins/bigdata-com
 ```
 
-Antigravity asks for your API key from [platform.bigdata.com/api-keys](https://platform.bigdata.com/api-keys) the first time, and keeps the plugin off until you enter it. To check the plugin before installing it, run `agy plugin validate plugins/bigdata-com`; the one warning about `.mcp.json` is expected, because that file is for Claude Code.
+To check the plugin before installing it, run `agy plugin validate plugins/bigdata-com`; the one warning about `.mcp.json` is expected, because that file is for Claude Code.
 
 ### Microsoft Copilot Studio
 

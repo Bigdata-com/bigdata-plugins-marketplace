@@ -1,18 +1,11 @@
 {
   "mcpServers": {
-    "bigdata": {
-      "url": "https://mcp.bigdata.com/",
-      "headers": {
-        "x-api-key": "${BIGDATA_API_KEY}"
-      },
-      "variables": [
-        {
-          "name": "BIGDATA_API_KEY",
-          "title": "Bigdata.com API key",
-          "description": "API key from platform.bigdata.com/api-keys. Queries run under your account's content entitlements.",
-          "link": "https://platform.bigdata.com/api-keys"
-        }
-      ]
+    "bigdata-com": {
+      "serverUrl": "https://mcp.bigdata.com/",
+      "oauth": {
+        "clientId": "YOUR_CLIENT_ID",
+        "clientSecret": "YOUR_CLIENT_SECRET"
+      }
     }
   }
 }
