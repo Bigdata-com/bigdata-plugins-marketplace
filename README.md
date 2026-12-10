@@ -137,7 +137,7 @@ Replace the placeholder in the `x-api-key` field with your key and click **Insta
 
 Install the **bigdata-com** plugin from the Antigravity Marketplace, then click **Authenticate** on the `bigdata-com` MCP server under **Customizations > Installed** (or run `/mcp` in the Antigravity CLI) and sign in with your Bigdata.com account.
 
-To install from a local clone instead, replace the OAuth placeholders in `plugins/bigdata-com/mcp_config.json` with credentials from an OAuth client configured with `https://antigravity.google/oauth-callback` as an allowed redirect URI (or use an `x-api-key` header from [platform.bigdata.com/api-keys](https://platform.bigdata.com/api-keys)), and run:
+To install from a local clone instead, run:
 
 ```bash
 git clone https://github.com/Bigdata-com/bigdata-plugins-marketplace
