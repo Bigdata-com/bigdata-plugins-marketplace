@@ -53,4 +53,4 @@ The Antigravity manifest is `.antigravity-plugin/plugin.json` and its connector 
 
 ## License
 
-See [LICENSE](LICENSE), or contact legal@ravenpack.com.
+The files in this folder are licensed under the Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE). The license covers these files only, not the Bigdata.com service, MCP server or data. Questions: legal@ravenpack.com.

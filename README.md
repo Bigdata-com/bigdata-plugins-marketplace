@@ -233,4 +233,4 @@ Bigdata.com is the definitive data layer for AI in finance. It unifies the world
 
 ## License
 
-See [LICENSE](LICENSE) for details, or contact legal@ravenpack.com.
+See [LICENSE](LICENSE) for details, or contact legal@ravenpack.com. The plugin in `plugins/bigdata-com` has its own license (Apache-2.0, see its [LICENSE](plugins/bigdata-com/LICENSE) and [NOTICE](plugins/bigdata-com/NOTICE)).
