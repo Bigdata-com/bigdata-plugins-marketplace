@@ -1,0 +1,20 @@
+Bigdata.com plugin
+Copyright 2026 RavenPack International S.L.
+
+The files in this folder (plugins/bigdata-com), namely the plugin manifests,
+the MCP connector configuration, the skills and their reference files, and the
+logo, are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This license applies only to those files. It does not apply to, and grants no
+rights in, the Bigdata.com service, the Bigdata.com MCP server, its APIs, or
+any data or content available through them. Use of the service and its data
+requires a Bigdata.com account and remains subject to the applicable Master
+Agreement and Order Schedule, Trial Agreement or terms and conditions
+(https://bigdata.com/terms-and-conditions).
+
+The rest of the repository outside this folder remains under the terms in the
+root LICENSE file.
+
+Bigdata.com and RavenPack are trademarks of RavenPack. This license does not
+grant permission to use these names or logos, except as needed to describe the
+origin of the files.

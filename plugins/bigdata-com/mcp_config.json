@@ -3,8 +3,7 @@
     "bigdata-com": {
       "serverUrl": "https://mcp.bigdata.com/",
       "oauth": {
-        "clientId": "YOUR_CLIENT_ID",
-        "clientSecret": "YOUR_CLIENT_SECRET"
+        "clientId": "0ST38DHypvea3kjc"
       }
     }
   }

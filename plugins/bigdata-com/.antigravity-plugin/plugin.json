@@ -6,9 +6,9 @@
   "description": "Cited financial research on companies, sectors, countries and markets: earnings, valuation, comps, risk, themes and macro, from licensed data.",
   "logo": "assets/bigdata-icon-black.svg",
   "suggestedPrompts": [
-    "Give me a market wrap for today with what moved and why.",
-    "Check my watchlist: Nvidia, Micron, ASML and TSMC, what changed this week?",
-    "Preview Micron's next earnings: consensus, what is priced in, and what to watch."
+    "Use Bigdata.com to give me a market wrap for today with what moved and why.",
+    "Use Bigdata.com to check my watchlist: Nvidia, Micron, ASML and TSMC, what changed this week?",
+    "Use Bigdata.com to preview Micron's next earnings: consensus, what is priced in, and what to watch."
   ],
   "author": {
     "name": "RavenPack",
@@ -17,7 +17,7 @@
   },
   "homepage": "https://docs.bigdata.com/mcp-reference/plugins/bigdata-com",
   "repository": "https://github.com/Bigdata-com/bigdata-plugins-marketplace",
-  "license": "Proprietary",
+  "license": "Apache-2.0",
   "keywords": [
     "bigdata",
     "ravenpack",
