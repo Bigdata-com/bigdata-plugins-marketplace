@@ -16,7 +16,7 @@ In Claude Code, run `/plugin marketplace add Bigdata-com/bigdata-plugins-marketp
 claude mcp add --transport http bigdata_com https://mcp.bigdata.com/ --header "x-api-key: YOUR_API_KEY"
 ```
 
-In Google Antigravity, install the **bigdata-com** plugin from the Antigravity Marketplace, then click **Authenticate** on the `bigdata-com` MCP server under **Customizations > Installed** (or run `/mcp` in the Antigravity CLI) and sign in with your Bigdata.com account. To install from a local clone instead, run `agy plugin install ./plugins/bigdata-com` from the repository root. The connector points to `https://mcp.bigdata.com/` and signs in with OAuth through a public client (PKCE, no client secret).
+In Google Antigravity, install the **bigdata-com** plugin from the Antigravity Marketplace, then click **Authenticate** on the `bigdata-com` MCP server under **Customizations > Installed** (or run `/mcp` in the Antigravity CLI) and sign in with your Bigdata.com account. To install from a local clone instead, run `agy plugin install ./plugins/bigdata-com` from the repository root.
 
 Then ask something like "Prepare an earnings preview for Broadcom".
 
