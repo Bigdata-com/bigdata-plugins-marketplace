@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "app-69491eceef3c8191beb70788b7840429",
-  "version": "11.0.1",
+  "version": "11.0.2",
   "description": "Bigdata.com brings cited market data, news, filings, transcripts, fundamentals, sentiment and 24 research skills into ChatGPT.",
   "author": {
     "name": "RavenPack",
