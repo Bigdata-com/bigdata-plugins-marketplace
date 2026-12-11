@@ -10,7 +10,7 @@ Turn the way the user works into a skill they can rerun. The product is their me
 4. **Draft the skill.**
 5. **Dry-run it** on a real case.
 6. **Iterate** on the output, not on the skill text.
-7. **Save it and hand over.**
+7. **Save it, after the user approves the files, and hand over.**
 
 Start from what you know. If the conversation already holds the task and the user's preferences for it, use them as the first draft and confirm them; do not ask again what they already told you. If the user wants to change a skill they built before, go to "Revise a skill".
 
@@ -109,13 +109,24 @@ Use this section when the user will run the skill on a schedule, or wants each r
    Run my weekly holdings review for my Core EU banks list.
    ```
 
-3. **Delivery.** Settle the form first, then where the output goes: the conversation, a chat channel or message, an email, a document. Offer only destinations the host is actually connected to. Reformat for the destination (a chat message gets the top line, the flagged items and the sources, not the full report) and keep the citations in every form. On the first run, draft rather than send, so the user sees the format before anyone else does. Decide with the user what an empty run sends: a one-line "nothing today", or nothing. If the destination is not available at run time, deliver in the conversation and say delivery was skipped. Always say what was sent and where.
-4. **Names, not ids.** Store names (the user's list, the destination) in the skill and look them up on each run, so the skill survives a list or channel being recreated. A scheduled run has nobody to answer questions, so everything it needs must resolve without asking. If a value has to be pinned, keep it in one dated block near the top of `SKILL.md`.
+3. **Delivery.** Settle the form first, then where the output goes: the conversation, a chat channel or message, an email, a document. Offer only destinations the host is actually connected to. Reformat for the destination (a chat message gets the top line, the flagged items and the sources, not the full report) and keep the citations in every form. A skill that delivers by email or to a chat never sends a message on its own. Write one of these two rules into the skill, and ask the user which one:
+   - **Draft only** (the default, and the only choice for a scheduled run): every run creates a draft in the user's email or chat app for the user to check and send. It never sends the message.
+   - **Confirm each send** (only for runs the user starts and watches): before each send, show the exact recipients or channel and the full message, and send only after the user says yes in that run. A yes from an earlier run does not count.
+
+   If the destination cannot hold a draft and nobody is there to confirm, deliver in the conversation (or save a document) and say the message was not sent. Decide with the user what an empty run delivers: a one-line "nothing today", or nothing. If the destination is not available at run time, deliver in the conversation and say delivery was skipped. Always say what was drafted or sent, and where.
+4. **Names, not ids.** Store names (the user's list, the destination) in the skill and look them up on each run, so the skill survives a list or channel being recreated. A scheduled run has nobody to answer questions, so everything it needs to gather and write must resolve without asking. Sending is the exception: a scheduled run never sends an email or a chat message, it leaves a draft (see "Delivery"). If a value has to be pinned, keep it in one dated block near the top of `SKILL.md`.
 5. **At handover, say what runs on its own and what does not.** A saved skill runs only when the user starts it or their schedule does.
 
 ## Step 7: Save it and hand over
 
-Write a host-native skill folder named after the skill:
+Do not write a skill to the user's host until the user approves it. Before you save, show the user:
+
+- **Where it goes:** the full path of the folder you will write in their skills folder, or the name of the `.skill` file you will give them.
+- **What it holds:** the full content of every file you will write.
+
+Then ask, on its own, whether to save it there, and wait for a clear yes. If a skill with that name already exists, say so and that saving replaces it, and ask whether to replace it or use a new name. If the user asks for a change, make it and show the files again before you save. Never save on an assumed yes.
+
+After the user approves, write a host-native skill folder named after the skill:
 
 - **A host with a skills folder you can write to** (for example Claude Code or Codex): write the folder into the user's skills folder.
 - **A host that installs skills from a file** (for example Claude.ai): package the folder as a `.skill` zip file, give it to the user, and tell them where to upload it.
@@ -125,7 +136,7 @@ Then tell the user, in plain words: what to type to start it, what it produces, 
 
 ## Revise a skill
 
-When the user asks to update a skill they built: read the saved skill, ask what should change (one question at a time), and apply each change as a general rule. Keep the skill's name and the three rules above. Dry-run the changed skill, then save it over the old version, or give the new file to upload in its place.
+When the user asks to update a skill they built: read the saved skill, ask what should change (one question at a time), and apply each change as a general rule. Keep the skill's name and the three rules above. Dry-run the changed skill. Before you save, show the user the full path of the skill you will replace and what changes: a diff of each changed file (the old and new lines), and the full content of any new file. Ask whether to save over the old version, and wait for a clear yes. Until then, leave the old version as it is. After the user approves, save it over the old version, or give the new file to upload in its place.
 
 ## Before you hand over
 
@@ -140,4 +151,5 @@ Check the skill against this list:
 - The user saw at least one dry-run output.
 - A skill that covers a list says where the list comes from and states its coverage in every output.
 - A recurring skill has its memory tags, a destination, an empty-run rule and a paste-ready schedule prompt.
+- A skill that delivers by email or to a chat creates drafts, or shows the recipients or channel and the full message and waits for a yes before each send. A scheduled run only drafts.
 - The identity line is there; no tool names; no other skills named.
