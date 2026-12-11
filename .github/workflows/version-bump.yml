@@ -1,0 +1,28 @@
+name: version-bump
+
+# Every pull request that changes the bigdata-com plugin (the plugin folder,
+# the Microsoft and OpenAI packages, or server.json) must bump the version in
+# every manifest, otherwise hosts do not deliver the update to installed users.
+# It also checks that the manifests that share a version stay equal.
+# The rules live in packaging/bigdata-com/scripts/check_version_bump.py.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  version-bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check plugin version bumps
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "$BASE_REF"
+          python3 packaging/bigdata-com/scripts/check_version_bump.py --base "origin/$BASE_REF"
