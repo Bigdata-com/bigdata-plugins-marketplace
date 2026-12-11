@@ -2,7 +2,7 @@
   "name": "bigdata-com",
   "displayName": "Bigdata.com",
   "description": "Financial research on companies, sectors, countries and markets with Bigdata.com data: market wraps and watchlist checks, company briefs and why a stock moved, earnings previews and reviews, deep dives, theses, valuation and comps, scenarios, earnings quality, moats, capital allocation, risk and credit, deals and special situations, sector, theme, country and macro comparisons, and screens. Every report cites its sources, states what the price implies, and gives no buy, hold or sell call. Powered by the Bigdata.com MCP connector.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://claude.com/marketplace/plugins/bigdata-com",
   "repository": "https://github.com/Bigdata-com/bigdata-plugins-marketplace/tree/main/plugins/bigdata-com",
