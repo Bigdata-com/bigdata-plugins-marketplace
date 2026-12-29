@@ -46,7 +46,7 @@ Prepare an earnings preview for Broadcom with inline citations.
 | ChatGPT | OAuth | [Official plugin](https://chatgpt.com/plugins/plugin_asdk_app_69491eceef3c8191beb70788b7840429) in the OpenAI plugin directory: [Web page link](https://openai.com/business/plugins/bigdata-com/). Sign in with your Bigdata.com account. |
 | Microsoft Copilot Studio | OAuth | Listed in the Copilot Studio tool catalog as Bigdata.com MCP. |
 | Google Antigravity | OAuth | Official **bigdata-com** plugin in the Antigravity Marketplace. Sign in with your Bigdata.com account. |
-| Cursor, VS Code, Copilot CLI, Claude Code, Codex, Snowflake Cortex Code, Qwen Code, Grok, Cline and any other MCP client | API key | Send the key as the `x-api-key` header. |
+| Cursor, VS Code, Kiro, Copilot CLI, Claude Code, Codex, Snowflake Cortex Code, Qwen Code, Grok, Cline and any other MCP client | API key | Send the key as the `x-api-key` header. |
 
 GitHub Docs state that Copilot cloud agent and Copilot code review "do not currently support remote MCP servers that leverage OAuth", so use the API key there.
 
@@ -132,6 +132,25 @@ To sign in with OAuth instead, create a client under [OAuth Clients](https://pla
 [![Install MCP Server in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=bigdata.com&config=eyJ1cmwiOiJodHRwczovL21jcC5iaWdkYXRhLmNvbS8iLCJoZWFkZXJzIjp7IngtYXBpLWtleSI6ImJkX3YxX1hYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYIn19)
 
 Replace the placeholder in the `x-api-key` field with your key and click **Install**. Guide: [MCP Integration with API Key](https://docs.bigdata.com/mcp-reference/api-integrations/mcp-api-integration). Cursor Teams and Enterprise admins can import this repository as a team marketplace (Dashboard, Plugins & MCPs, Add Marketplace, Import from Repo); the Cursor manifests are in `.cursor-plugin/`.
+
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=bigdata.com&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.bigdata.com%2F%22%2C%22headers%22%3A%7B%22x-api-key%22%3A%22YOUR_API_KEY%22%7D%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Replace the placeholder in the `x-api-key` field with your key, or add this to `.kiro/settings/mcp.json` (workspace) or `~/.kiro/settings/mcp.json` (user):
+
+```json
+{
+  "mcpServers": {
+    "bigdata.com": {
+      "url": "https://mcp.bigdata.com/",
+      "headers": {
+        "x-api-key": "YOUR_API_KEY"
+      }
+    }
+  }
+}
+```
 
 ### Google Antigravity
 
